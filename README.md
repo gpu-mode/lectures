@@ -250,3 +250,7 @@ Speakers: Peter Bell, Mario Lezcano, Keren Zhou
 Speaker: Cris Cecka
 - [Slides](lecture_114)
 - [Code](https://github.com/NVlabs/CuTe)
+
+## Lecture 125: Formalizing PTX in Lean
+Speakers: Ben and Tom Koska
+- [Slides](lecture_125)
